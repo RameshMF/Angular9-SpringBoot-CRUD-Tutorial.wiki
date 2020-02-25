@@ -1,11 +1,11 @@
 In this tutorial, we will learn about how to use Cipher class, which provides cryptographic encryption and decryption functionality in Java.
 
-# Java Cipher Class 
+# Java Cipher class overview
 The Java Cipher (javax.crypto.Cipher) class represents an encryption algorithm. The term Cipher is a standard term for an encryption algorithm in the world of cryptography. 
 
 You can use a Cipher instance to encrypt and decrypt data in Java. 
 
-## Creating a Cipher object
+# Creating a Cipher object
 Before you can use a Java Cipher you just create an instance of the Cipher class. You create a Cipher instance by calling its getInstance() method with a parameter telling what type of encryption algorithm you want to use. Here is an example of creating a Java Cipher instance:
 ```java
 Cipher cipher = Cipher.getInstance("AES");
