@@ -18,7 +18,7 @@ Here are the APIs/methods added to String class in Java 11:
 
 * Stream<String> java.lang.String.lines() - The lines() instance method returns a Stream of lines extracted from the string, separated by line terminators.
 
-Let's all the above new String APIs with an example.
+Let's see the usage of all the above new String APIs with an example.
 
 # repeat()
 As the name suggests, the repeat() instance method repeats the string content.
