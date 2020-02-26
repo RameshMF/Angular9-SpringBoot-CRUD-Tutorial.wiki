@@ -3,21 +3,20 @@ Java 11 added a few useful APIs to the commonly used String class. In this tutor
 Here are the APIs/methods added to String class in Java 11:
 
 
-* String java.lang.String.repeat(int count) - This method returns a string whose value is the concatenation of this string repeated count times.
-
-* String java.lang.String.strip() - This method returns a string whose value is this string, with all leading and trailing white space removed.
-
-
-* String java.lang.String.stripLeading() - This method returns a string whose value is this string, with all leading white space removed. 
+* String java.lang.String.repeat(int count) - As the name suggests, the repeat() instance method repeats the string content.
+* String java.lang.String.strip() - The strip() instance method returns a string with all leading and trailing whitespaces removed.
 
 
-* String java.lang.String.stripTrailing() - This method returns a string whose value is this string, with all trailing white space removed. 
+* String java.lang.String.stripLeading() - This method returns a string with all leading white space removed. 
 
 
-* boolean java.lang.String.isBlank() - This method returns true if the string is empty or contains only white space codepoints, otherwise false.
+* String java.lang.String.stripTrailing() - This method returns a string with all trailing white space removed. 
 
 
-* Stream<String> java.lang.String.lines() - This method returns a stream of lines extracted from this string, separated by line terminators. 
+* boolean java.lang.String.isBlank() - The isBlank() instance method returns true if the string is empty or contains only whitespace. Otherwise, it returns false.
+
+
+* Stream<String> java.lang.String.lines() - The lines() instance method returns a Stream of lines extracted from the string, separated by line terminators.
 
 Let's all the above new String APIs with an example.
 
