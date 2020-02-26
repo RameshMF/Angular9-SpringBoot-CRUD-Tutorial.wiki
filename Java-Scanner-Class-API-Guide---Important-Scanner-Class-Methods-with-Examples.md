@@ -1,0 +1,1 @@
+https://www.javaguides.net/2020/02/java-scanner-class-example-tutorial.html
