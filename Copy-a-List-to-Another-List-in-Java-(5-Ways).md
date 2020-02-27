@@ -44,6 +44,8 @@ Output:
 [Banana, Apple, mango, orange]
 [Banana, Apple, mango, orange]
 ```
+This approach isn't thread-safe. We may get ConcurrentAccessException error, to fix this problem we may need to use CopyOnWhiteArrayList, in which all mutative operations are implemented by making a fresh copy of the underlying array.
+
 # 2. Using addAll() method
 Another approach to copy elements is using the addAll method:
 ```java
